@@ -1,8 +1,11 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/runkids/skillshare/main/schemas/config.schema.json
+
 sources:
   skills: /Users/ronm/.config/skillshare/skills
   agents: /Users/ronm/.config/skillshare/agents
+
 mode: merge
+
 targets:
   claude:
     skills:
@@ -14,7 +17,7 @@ targets:
 extras:
   - name: rules
     targets:
-      - path: ~/.claude/rules
+      - path: /Users/ronm/.claude/rules
 
 ignore:
   - .DS_Store

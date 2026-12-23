@@ -1,23 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "improve": {
-      "source": "https://github.com/shadcn/improve/blob/main/skills/improve",
-      "type": "github-subdir",
-      "branch": "main",
-      "installed_at": "2026-11-11T14:50:34.298791+02:00",
-      "repo_url": "https://github.com/shadcn/improve.git",
-      "subdir": "skills/improve",
-      "version": "cac56e1",
-      "tree_hash": "7d77d76815e6deb704427f17f6e393f55e3cb6da",
-      "commit": "cac56e1ebd3c279aa9153616cfeac7b174ab90f9",
-      "file_hashes": {
-        "SKILL.md": "sha256:1599aa29e9b16424cb767779efac53fa56e3f38be92dff4ac587393a1ad5070a",
-        "references/audit-playbook.md": "sha256:587c1b927070f3c28139ad95ac34cc21a7da32618cfeb966cb774e58a865d4c8",
-        "references/closing-the-loop.md": "sha256:5d526bb378e1783bbeb68d7af527776cbe98cde27a1aeccbd13e818e5b73b454",
-        "references/plan-template.md": "sha256:7be76dd3c29442288fa7cee4432fc6e95c2fdbf748c9b356344bf647c5f8722e"
-      }
-    },
     "skillshare": {
       "source": "github.com/runkids/skillshare/skills/skillshare",
       "type": "github-subdir",
@@ -42,10 +25,5 @@
         "scripts/run.sh": "sha256:e434ebdb7d3ae0b37c00ddc36687bc975da9e766b8cb863f9aed9a624ebbdfa9"
       }
     }
-  },
-  "audit_accepted": {
-    "improve": [
-      "65defa5d04d043dadf20f5b5b39073593b40b6d026e819439e9571b1ec750852"
-    ]
   }
 }
