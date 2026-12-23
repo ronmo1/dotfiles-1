@@ -34,6 +34,7 @@ brew "gh" # GitHub command-line tool
 brew "git" # Distributed revision control system
 brew "git-delta" # Syntax-highlighting pager for git and diff output
 brew "git-gui" # Tcl/Tk UI for the git revision control system
+brew "gitleaks" # Audit git repos for secrets
 brew "gtk-doc" # GTK+ documentation tool
 brew "harfbuzz" # OpenType text shaping engine
 brew "helix" # Post-modern modal text editor
