@@ -44,3 +44,11 @@
 [diff]
   colorMoved = default
   algorithm = histogram
+
+[hook "protect-main"]
+  event = pre-commit
+  command = ~/.config/git/hooks/protect-main
+
+[hook "gitleaks"]
+  event = pre-commit
+  command = ~/.config/git/hooks/gitleaks

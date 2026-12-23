@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+#
+# pre-commit: scan staged changes for secrets.
+
+set -euo pipefail
+
+if ! command -v gitleaks >/dev/null 2>&1; then
+  printf 'gitleaks: not installed, so staged changes cannot be scanned. Run:\n' >&2
+  printf '  brew install gitleaks\n' >&2
+  exit 1
+fi
+
+exec gitleaks git --pre-commit --staged --redact --verbose --no-banner

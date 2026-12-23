@@ -32,7 +32,7 @@ cd ~/.dotfiles
 | `brew`       | Homebrew           | Brewfile of formulae and casks, installed with `./bootstrap brew`   |
 | `claude`     | Claude Code CLI    | AI assistant configuration and custom skills                        |
 | `ghostty`    | Terminal emulator  | Everforest color scheme, font, and key bindings                     |
-| `git`        | Git                | Global gitconfig, gitignore, and delta diff pager                   |
+| `git`        | Git                | Global gitconfig, gitignore, hooks, and delta diff pager            |
 | `lazygit`    | Git TUI            | Custom key bindings and UI preferences                              |
 | `sesh`       | Session manager    | tmux session picker configuration                                   |
 | `skillshare` | AI skill sync      | Skills and rules synced to Claude Code and Codex                    |

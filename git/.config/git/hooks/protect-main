@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+#
+# pre-commit: block commits on main or master.
+
+set -euo pipefail
+
+# A new repo needs its first commit on the default branch.
+git rev-parse --verify --quiet HEAD >/dev/null || exit 0
+
+branch="$(git symbolic-ref --quiet --short HEAD || true)"
+
+case "$branch" in
+  main | master)
+    printf 'protect-main: commits on %s are blocked. Create a branch first:\n' "$branch" >&2
+    printf '  git switch -c type/short-desc\n' >&2
+    exit 1
+    ;;
+esac
