@@ -16,3 +16,12 @@ Source of truth is `skillshare/.config/skillshare/skills/` (skills) and `skillsh
 ## Commits
 
 Scope is the package name: `chore(tmux): ...`, `feat(skillshare): ...`.
+
+## Pull requests
+
+Push branches only to the `fork` remote (`ronmo1/dotfiles-1`), never to `origin` (`ronmorgen/dotfiles`). Open the PR from the fork against upstream `main`:
+
+```bash
+git push -u fork <branch>
+gh pr create --repo ronmorgen/dotfiles --base main --head ronmo1:<branch>
+```
