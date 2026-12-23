@@ -18,6 +18,14 @@ extras:
   - name: rules
     targets:
       - path: /Users/ronm/.claude/rules
+  - name: global
+    file: AGENTS.md
+    targets:
+      - path: /Users/ronm/.claude
+        mode: import
+        as: CLAUDE.md
+      - path: /Users/ronm/.codex
+        mode: symlink
 
 ignore:
   - .DS_Store
